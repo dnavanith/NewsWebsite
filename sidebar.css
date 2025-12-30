@@ -1,0 +1,59 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.w3-sidebar {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+}
+
+.w3-sidebar a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.w3-sidebar a:hover {
+    background-color: #555;
+}
+
+.w3-main {
+    padding: 20px;
+}
+
+.w3-teal {
+    background-color: #008080;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.w3-button {
+    background-color: #008080;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.w3-button:hover {
+    background-color: #005555;
+}
+
+.w3-bar-item {
+    padding: 10px;
+}
+
+#mySidebar, #rightSidebar {
+    display: none;
+}
+
+@media screen and (max-width: 600px) {
+    #mySidebar, #rightSidebar {
+        width: 100%;
+    }
+}

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Homepage</title>
+    <link rel="stylesheet" href="webdevmp.css">
+    
+</head>
+<div class="top">
+    <img src="sitelogo.png" class="mainlogo" style="height: 120px;width: auto;">
+</div>
+
+<body>
+    
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <img src="website_logo2.png" alt="Website Logo" class="logo" style="height: 120px;width: auto;">
+            <nav>
+                <ul>
+                    <li><img src="home.jpg" alt="Home" class="sidebar-icon"><a href="webdevmp.html">Home</a></li>
+                    <img src="cinema.png" alt="Cinema" class="sidebar-icon"><p1 class="txt">Cinema News</p1>
+                  
+                        <li class="sub"><a href="#" onclick="showNewsByCategory('movie')">Movies</a></li>
+                        <li class="sub"><a href="#" onclick="showNewsByCategory('series')">Series</a></li>
+                        <li class="sub"><a href="#" onclick="showNewsByCategory('animated')">Animated</a></li>
+                        <li><img src="music.jpeg" alt="music" class="sidebar-icon"><a href="#" onclick="showNewsByCategory('music')">Music</a></li>
+                    <li><img src="games.jpeg" alt="Games" class="sidebar-icon"><a href="#" onclick="showNewsByCategory('gaming')">Gaming News</a></li>
+                    <li><img src="sports.jpeg" alt="Sports" class="sidebar-icon"><a href="#" onclick="showNewsByCategory('sports')">Sports News</a></li>
+                    <li><img src="support.jpg" class="sidebar-icon"><a href="supportus.html">Support Us</a></li>
+                    <li><img src="contact.jpg" class="sidebar-icon"><a href="contact.html">Contact Us</a></li>
+                    <li><img src="aboutme.jpeg" alt="About Me" class="sidebar-icon"><a href="aboutme.html">About Me</a></li>
+                    <li><img src="legalnotice.jpg" class="sidebar-icon"><a href="legalnotice.html">Legal Notices</a></li>
+                    <li class="butto"><img src="login.png" alt="Login" class="sidebar-icon"><a href="signin.html">Login/SignUp</a></li>
+                    
+                </ul>
+            </nav>
+        </aside>
+        <img src="sidebar.jpg" alt="Open Sidebar" class="toggle-btn" onclick="toggleSidebar()">
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search..." oninput="searchNews()">
+        </div>
+    </div>
+    <br>
+    
+
+
+    
+    <main>
+        
+        <div class="latestnews" id="latestnews">
+
+            <div class="trending">
+                <p1 class="trendingnow">Trending Now</p1> 
+                <div class="trend">
+                
+                        <div class="news-box1">
+                            <a href="page14.html" class="news-link">
+                                <div class="news-hover">
+                                    <div class="news-content">
+                                        <img src="mtv.gif" alt="News Image 1" class="news-img">
+                                        <h3 class="news-heading">Get Ready to Rock! MTV Video Music Awards Nominations Announced</h3>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="news-box2">
+                            <a href="page6.html" class="news-link">
+                                <div class="news-hover">
+                                    <div class="news-content">
+                                        <img src="fallout12.jpeg" alt="News Image 2" class="news-img">
+                                        <h3 class="news-heading">Fallout Series - A Post-Apocalyptic Adventure</h3>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="news-box3">
+                            <a href="page5.html" class="news-link">
+                                <div class="news-hover">
+                                    <div class="news-content">
+                                        <img src="joker5.jpeg" alt="News Image 3" class="news-img">
+                                        <h3 class="news-heading">Joker: Folie à Deux Trailer Breaks Records</h3>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="news-box4">
+                            <a href="page.html" class="news-link">
+                                <div class="news-hover">
+                                    <div class="news-content">
+                                        <img src="wdbg.jpg" alt="News Image 4" class="news-img">
+                                        <h3 class="news-heading">Watch Dogs Movie in Development</h3>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="news-box5">
+                            <a href="page10.html" class="news-link">
+                                <div class="news-hover">
+                                    <div class="news-content">
+                                        <img src="mrb.avif" alt="News Image 5" class="news-img">
+                                        <h3 class="news-heading">MrBeast's "Beast Games": The Biggest Reality Show Ever Gets Ready to Roar!</h3>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <span id="display" class="news-box6"></span>
+                
+                </div>
+                </div>
+                
+
+
+            <div class="news-container" data-category="sports"> 
+                <a href="page15.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="ipl.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">IPL 2024: The Cricket Extravaganza Continues!</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="music"> 
+                <a href="page14.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="mtv.gif" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Get Ready to Rock! MTV Video Music Awards Nominations Announced</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="gaming"> 
+                <a href="page13.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="sw.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">A Galaxy Far, Far Away Gets Even Bigger: New Open-World Star Wars RPG on the Horizon!</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="music"> 
+                <a href="page12.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="ts3.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Swifties Rejoice! Taylor Swift Announces "Speak Now (Taylor's Version)"</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="music"> 
+                <a href="page11.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="duabp2.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">K-Pop Meets Pop: Dua Lipa and BLACKPINK Collaboration Brewing?</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="series"> 
+                <a href="page10.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="mrb.avif" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">MrBeast's "Beast Games": The Biggest Reality Show Ever Gets Ready to Roar!</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="movie"> 
+                <a href="page9.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="arrhz.webp" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">A.R. Rahman and Hans Zimmer: Collaboration on the Horizon?</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="news-container" data-category="movie"> 
+                <a href="page8.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="tmnt2.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Cowabunga! A Gritty Reboot: R-Rated Teenage Mutant Ninja Turtles on the Way</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="news-container" data-category="movie"> 
+                <a href="page7.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="Monkey-Man-1.webp" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Monkey Man: Indian Release Date Uncertain</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="news-container" data-category="series"> 
+                <a href="page6.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="fallout.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Fallout Series - A Post-Apocalyptic Adventure </h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="news-container" data-category="movie"> 
+                <a href="page5.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="joker.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Joker: Folie à Deux Trailer Breaks Records </h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="news-container" data-category="sports">
+                <a href="page4.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="wwe.webp" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">WrestleMania 40: Champions Crowned, Records Broken! </h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="gaming movie">
+                <a href="page.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="wdbg.jpg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Watch Dogs Movie in Development </h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="news-container" data-category="movie"> 
+                <a href="page2.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="oppenheimerbg.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Oppenheimer Sweeps the 2024 Oscars with Seven Wins </h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+
+            <div class="news-container" data-category="movie">
+                <a href="page3.html" class="news-link">
+                    <div class="news-hover">
+                        <div class="news-item">
+                            <img src="oscarbg.jpeg" alt="News Image 1" class="news-image">
+                            <h3 class="news-title">Oscars 2024-Winners List </h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            
+            
+        </div>
+        <div id="pagination" class="pg"></div>
+        
+    </main>
+    <div class="end">
+        <br>
+        <a class="bottom" href="webdevmp.html">Home  </a> <a class="bottom" href="aboutme.html">About Us  </a> <a class="bottom" href="contact.html">Contact Us  </a> <br>
+        &copy, Copyrights, All rights reserved
+        <br>
+    </div>
+    
+</body>
+<script src="webdevmp.js"></script>
+</html>
+

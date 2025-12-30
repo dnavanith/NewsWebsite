@@ -1,0 +1,17 @@
+/* latestnews.css */
+.latestnews {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.news-container {
+    width: calc(33.33% - 20px);
+    margin-bottom: 20px;
+}
+
+/* Adjust the width and margin as needed */
+.sidebar-open {
+    transform: translateX(-150px); /* Adjust the value based on the sidebar width */
+    transition: transform 0.3s ease;
+}
